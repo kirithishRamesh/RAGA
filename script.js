@@ -6,10 +6,9 @@ const socialLinks = {
   instagram1: "https://www.instagram.com/ragavidpro/",
   instagram2: "https://www.instagram.com/kirithishedits/",
 
-  instagram3: "",
+  instagram3: "https://www.instagram.com/kirithish_07/",
 
-  youtube1: "",
-  youtube2: ""
+  youtube1: "https://www.youtube.com/kirithish_07/",
 };
 
 
